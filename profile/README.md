@@ -1,1 +1,1 @@
-<a href="https://discord.gg/yYZxHQQymV" target="_blank" rel="noopener noreferrer"><img width="2000" height="600" alt="image" src="https://github.com/user-attachments/assets/e9a44e4d-2ff4-4647-9df6-f3b70455703f" /></a>
+<a href="https://discord.gg/sQZSXrvEFp" target="_blank" rel="noopener noreferrer"><img width="2000" height="600" alt="image" src="https://cdn.qduo.xyz/i/voxexb.png" /></a>
